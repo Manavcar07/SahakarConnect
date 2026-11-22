@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SahakarConnect</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7f5;
+            color: #183b2b;
+        }
+
+        nav {
+            background: #155c3b;
+            color: white;
+            padding: 22px 8%;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+            background: linear-gradient(135deg, #155c3b, #279568);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            margin-bottom: 35px;
+        }
+
+        .hero button {
+            background: white;
+            color: #155c3b;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 7px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 55px 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 260px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 15px #00000012;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #155c3b;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>🌿 SahakarConnect</nav>
+
+    <section class="hero">
+
+        <h1 th:text="${projectName}">SahakarConnect</h1>
+
+        <p th:text="${tagline}">
+            Connecting Communities, Empowering Cooperation
+        </p>
+
+        <button>Explore Platform</button>
+
+    </section>
+
+    <section class="features">
+
+        <div class="card">
+            <h3>🤝 Community</h3>
+            <p>Connect with your local cooperative community.</p>
+        </div>
+
+        <div class="card">
+            <h3>📢 Announcements</h3>
+            <p>Stay updated with important community news.</p>
+        </div>
+
+        <div class="card">
+            <h3>💼 Services</h3>
+            <p>Access cooperative services in one place.</p>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 SahakarConnect | Built for Cooperative Communities
+    </footer>
+
+</body>
+</html>
